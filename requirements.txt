@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+pytesseract
+nltk # Replacement for spaCy
+pillow
+numpy
+opencv-python # For array handling
